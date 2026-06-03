@@ -1,0 +1,68 @@
+body {
+    background-color: #0b1016; 
+    color: #c9d1d9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cabecalho {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+h1 {
+    color: #58a6ff;
+    margin-bottom: 5px;
+    font-size: 26px;
+}
+
+.integrantes {
+    font-size: 13px;
+    color: #8b949e;
+    font-style: italic;
+    margin-top: 0;
+}
+
+#canvas-container {
+    border: 2px solid #30363d;
+    border-radius: 6px;
+    box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.8);
+    line-height: 0; 
+    margin-bottom: 20px;
+}
+
+.informacoes {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    padding: 20px;
+    width: 800px; 
+    box-sizing: border-box;
+}
+
+.informacoes h2 {
+    color: #58a6ff;
+    font-size: 18px;
+    margin-top: 0;
+    border-bottom: 1px solid #30363d;
+    padding-bottom: 8px;
+}
+
+.informacoes p {
+    line-height: 1.6;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.instrucao-clique {
+    background-color: #23863615;
+    border-left: 4px solid #238636;
+    padding: 10px 15px;
+    margin-top: 15px;
+    border-radius: 0 4px 4px 0;
+}
+.instrucao-clique p { margin: 0; color: #7ee787; }
